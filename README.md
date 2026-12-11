@@ -53,6 +53,11 @@
   </a>
 </p>
 
+<p align="center">
+  🎙️ <b>Deep Dive of rwilliamspbg-ops</b> — deep dives into private infrastructure, plus <i>Security This Morning</i>, a daily briefing: headlines vs. what to actually do.<br/>
+  Listen on <a href="https://open.spotify.com/show/5MrRgJoWqfOj3p68hIglo6">Spotify</a> or <a href="https://www.spreaker.com/show/7123568">Spreaker</a> · Follow along on <a href="https://bsky.app/profile/sovereignmohawk.bsky.social">Bluesky</a> and <a href="https://x.com/RyanWill98382">X</a>
+</p>
+
 ---
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00F0FF,50:00FF9F,100:FF00FF&height=90&section=header&text=About%20Me&fontSize=32&fontColor=ffffff&fontAlignY=40" width="100%" alt="About Me" />
