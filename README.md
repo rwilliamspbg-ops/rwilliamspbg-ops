@@ -12,44 +12,41 @@
 
 <p align="center">
   <a href="https://github.com/rwilliamspbg-ops">
-    <img src="https://img.shields.io/badge/Repos-24+-00F0FF?style=for-the-badge&logo=github&logoColor=white&labelColor=0e1923" alt="Repos" />
+    <img src="https://img.shields.io/badge/Repos-24+-00F0FF?style=flat-square&logo=github&logoColor=white&labelColor=0e1923" alt="Repos" />
   </a>
   <a href="https://github.com/rwilliamspbg-ops">
-    <img src="https://img.shields.io/badge/Commits-4k+-00FF9F?style=for-the-badge&logo=git&logoColor=white&labelColor=0e1923" alt="Commits" />
+    <img src="https://img.shields.io/badge/Commits-4k+-00FF9F?style=flat-square&logo=git&logoColor=white&labelColor=0e1923" alt="Commits" />
   </a>
   <a href="https://crates.io/users/rwilliamspbg-ops">
-    <img src="https://img.shields.io/badge/Crates-8+_published-FF00FF?style=for-the-badge&logo=rust&logoColor=white&labelColor=0e1923" alt="Crates" />
+    <img src="https://img.shields.io/badge/Crates-8+_published-FF00FF?style=flat-square&logo=rust&logoColor=white&labelColor=0e1923" alt="Crates" />
   </a>
-  <img src="https://img.shields.io/badge/Focus-Federated_Learning-00F0FF?style=for-the-badge&labelColor=0e1923" alt="Federated learning" />
-  <img src="https://img.shields.io/badge/Security-Post--Quantum-00FF9F?style=for-the-badge&labelColor=0e1923" alt="Post-quantum" />
-  <img src="https://img.shields.io/badge/Verification-Formal_%2B_BFT-FF00FF?style=for-the-badge&labelColor=0e1923" alt="Formal verification" />
-  <img src="https://komarev.com/ghpvc/?username=rwilliamspbg-ops&style=for-the-badge&color=00F0FF&label=PROFILE+VIEWS&labelColor=0e1923" alt="Profile views" />
+  <img src="https://img.shields.io/github/followers/rwilliamspbg-ops?label=Followers&style=flat-square&color=00FF9F&logo=github&logoColor=white&labelColor=0e1923" alt="GitHub Followers" />
+  <img src="https://img.shields.io/github/stars/rwilliamspbg-ops?label=Stars&style=flat-square&color=00F0FF&logo=github&logoColor=white&labelColor=0e1923" alt="GitHub Stars" />
+  <img src="https://img.shields.io/badge/Primary%20Languages-Rust%20%7C%20Go%20%7C%20Lean4-FF00FF?style=flat-square&logo=rust&logoColor=white&labelColor=0e1923" alt="Top Languages" />
+  <img src="https://komarev.com/ghpvc/?username=rwilliamspbg-ops&style=flat-square&color=00F0FF&label=PROFILE+VIEWS&labelColor=0e1923" alt="Profile views" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Focus-Federated_Learning-00F0FF?style=flat-square&labelColor=0e1923" alt="Federated learning" />
+  <img src="https://img.shields.io/badge/Security-Post--Quantum-00FF9F?style=flat-square&labelColor=0e1923" alt="Post-quantum" />
+  <img src="https://img.shields.io/badge/Verification-Formal_%2B_BFT-FF00FF?style=flat-square&labelColor=0e1923" alt="Formal verification" />
 </p>
 
 <p align="center">
   <a href="https://rwilliamspbg-ops.github.io/Ghostlink/">
-    <img src="https://img.shields.io/badge/Docs-Ghostlink-00F0FF?style=for-the-badge&labelColor=0e1923" alt="Ghostlink docs" />
+    <img src="https://img.shields.io/badge/Docs-Ghostlink-00F0FF?style=flat-square&labelColor=0e1923" alt="Ghostlink docs" />
   </a>
   <a href="https://orcid.org/0009-0005-1126-7004">
-    <img src="https://img.shields.io/badge/ORCID-0009--0005--1126--7004-A6CE39?style=for-the-badge&logo=orcid&logoColor=white&labelColor=0e1923" alt="ORCID" />
+    <img src="https://img.shields.io/badge/ORCID-0009--0005--1126--7004-A6CE39?style=flat-square&logo=orcid&logoColor=white&labelColor=0e1923" alt="ORCID" />
   </a>
   <a href="https://www.linkedin.com/in/rwilliams-pa/">
-    <img src="https://img.shields.io/badge/LinkedIn-rwilliams--pa-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0e1923" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/LinkedIn-rwilliams--pa-0A66C2?style=flat-square&logo=linkedin&logoColor=white&labelColor=0e1923" alt="LinkedIn" />
   </a>
   <a href="https://github.com/sponsors/rwilliamspbg-ops">
-    <img src="https://img.shields.io/badge/Sponsor-FF00FF?style=for-the-badge&logo=githubsponsors&logoColor=white&labelColor=0e1923" alt="Sponsor" />
+    <img src="https://img.shields.io/badge/Sponsor-FF00FF?style=flat-square&logo=githubsponsors&logoColor=white&labelColor=0e1923" alt="Sponsor" />
   </a>
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/github/followers/rwilliamspbg-ops?label=Followers&style=for-the-badge&color=00FF9F&logo=github&logoColor=white&labelColor=0e1923" alt="GitHub Followers" />
-  <img src="https://img.shields.io/github/stars/rwilliamspbg-ops?label=Total%20Stars&style=for-the-badge&color=00F0FF&logo=github&logoColor=white&labelColor=0e1923" alt="GitHub Stars" />
-  <img src="https://img.shields.io/badge/Primary%20Languages-Rust%20%7C%20Go%20%7C%20Lean4-FF00FF?style=for-the-badge&logo=rust&logoColor=white&labelColor=0e1923" alt="Top Languages" />
-</p>
-
-<p align="center">
   <a href="https://open.spotify.com/episode/3w1hSN7ns5DRlNcqjjlmrc?si=JFNgojkaSn-ZR8Hg49VA4g">
-    <img src="https://img.shields.io/badge/%F0%9F%8E%99%EF%B8%8F_Listen_on_Spotify-1ED760?style=for-the-badge&logo=spotify&logoColor=black&labelColor=0e1923" alt="Listen on Spotify" />
+    <img src="https://img.shields.io/badge/%F0%9F%8E%99%EF%B8%8F_Listen_on_Spotify-1ED760?style=flat-square&logo=spotify&logoColor=black&labelColor=0e1923" alt="Listen on Spotify" />
   </a>
 </p>
 
@@ -90,16 +87,6 @@ Currently scaling **Ghostlink** — a distributed LLM inference fabric across he
       <code>Rust</code> · <code>MIT</code>
     </td>
     <td width="33%" align="center" valign="top">
-      <a href="https://github.com/rwilliamspbg-ops/RustForge">
-        <img src="https://socialify.git.ci/rwilliamspbg-ops/RustForge/image?description=1&font=Inter&forks=1&issues=1&language=1&name=1&owner=1&pattern=Circuit%20Board&stargazers=1&theme=Dark" alt="RustForge" width="100%" />
-      </a>
-      <br/>
-      <b><a href="https://github.com/rwilliamspbg-ops/RustForge">RustForge</a></b><br/>
-      Modular Rust test-suite template<br/>
-      <sub>cargo test → fuzz · property · bench · compile-fail</sub><br/>
-      <code>Rust</code> · <code>Apache-2.0</code>
-    </td>
-    <td width="33%" align="center" valign="top">
       <a href="https://github.com/rwilliamspbg-ops/Sovereign-Mohawk-Proto">
         <img src="https://raw.githubusercontent.com/rwilliamspbg-ops/Sovereign-Mohawk-Proto/main/assets/img/social-preview.png" alt="Sovereign Mohawk Proto" width="100%" />
       </a>
@@ -111,6 +98,19 @@ Currently scaling **Ghostlink** — a distributed LLM inference fabric across he
       10M-node federated learning<br/>
       <sub>BFT · 10ms zk-SNARKs · 2026 PQC overhaul</sub><br/>
       <code>Go</code> · <code>Apache-2.0</code>
+    </td>
+    <td width="33%" align="center" valign="top">
+      <a href="https://github.com/rwilliamspbg-ops/Mohawk-Fabric">
+        <img src="https://raw.githubusercontent.com/rwilliamspbg-ops/Mohawk-Fabric/main/docs/assets/social/mohawk-fabric-banner.png" alt="Mohawk Fabric" width="100%" />
+      </a>
+      <br/>
+      <a href="https://github.com/rwilliamspbg-ops/Mohawk-Fabric">
+        <img src="https://raw.githubusercontent.com/rwilliamspbg-ops/Mohawk-Fabric/main/docs/assets/social/mohawk-fabric-avatar.png" alt="Mohawk Fabric logo" height="36" />
+      </a><br/>
+      <b><a href="https://github.com/rwilliamspbg-ops/Mohawk-Fabric">Mohawk Fabric</a></b><br/>
+      Verified local inference fabric<br/>
+      <sub>Ghostlink engine · tensor split · AF_XDP datapath · FL Beta</sub><br/>
+      <code>Rust</code> · <code>Apache-2.0</code>
     </td>
   </tr>
 </table>
