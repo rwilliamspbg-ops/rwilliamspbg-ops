@@ -101,7 +101,7 @@ Currently scaling **Ghostlink** — a distributed LLM inference fabric across he
     </td>
     <td width="33%" align="center" valign="top">
       <a href="https://github.com/rwilliamspbg-ops/Mohawk-Fabric">
-        <img src="https://raw.githubusercontent.com/rwilliamspbg-ops/Mohawk-Fabric/main/docs/assets/social/mohawk-fabric-banner.png" alt="Mohawk Fabric" width="100%" />
+        <img src="https://raw.githubusercontent.com/rwilliamspbg-ops/Mohawk-Fabric/main/docs/assets/social/mohawk-fabric-og.png" alt="Mohawk Fabric" width="100%" />
       </a>
       <br/>
       <a href="https://github.com/rwilliamspbg-ops/Mohawk-Fabric">
